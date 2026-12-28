@@ -1,8 +1,7 @@
 import type { StaticImageData } from 'next/image'
 import suaGrana from '@/img/sua-grana.webp'
-import smartRecipe from '@/img/smart-recipe.webp'
 import daevanion from '@/img/daevanion.webp'
-import madeireira from '@/img/madeireira.webp'
+import zapSimples from '@/img/zap-simples.webp'
 
 export type Lang = 'en' | 'pt'
 type T = Record<Lang, string>
@@ -277,7 +276,7 @@ export type Project = {
   about: T
   image: StaticImageData
   alt: T
-  /** Missing when the site is no longer online. */
+  /** Missing when there is no public site to open. */
   href?: string
   code?: string
 }
@@ -308,24 +307,14 @@ export const projects: Project[] = [
     code: 'https://github.com/icaroxavier/aion2-daevanion',
   },
   {
-    name: 'Smart Recipe',
+    name: 'Zap Simples',
     about: {
-      en: 'Type what’s in your kitchen and get a recipe back. My first app with the OpenAI API.',
-      pt: 'Digite o que tem na cozinha e receba uma receita. Meu primeiro app com a API da OpenAI.',
+      en: 'A lightweight WhatsApp inbox with an API, so an AI assistant can read and send messages for you. Each account’s data stays in its own PostgreSQL schema. Node.js and Express.',
+      pt: 'Uma caixa de entrada leve do WhatsApp com API, para um assistente de IA ler e enviar mensagens por você. Os dados de cada conta ficam em um schema próprio no PostgreSQL. Node.js e Express.',
     },
-    image: smartRecipe,
-    alt: { en: 'Smart Recipe form', pt: 'Formulário do Smart Recipe' },
-    href: 'https://smartrecipe.vercel.app',
-    code: 'https://github.com/icaroxavier/smart-recipe',
-  },
-  {
-    name: 'Madeireira Geovane',
-    about: {
-      en: 'A lead-generation landing page for a lumber company, built on my own as a freelancer.',
-      pt: 'Landing page de geração de contatos para uma madeireira, feita por mim como freelancer.',
-    },
-    image: madeireira,
-    alt: { en: 'Madeireira Geovane landing page', pt: 'Landing page da Madeireira Geovane' },
+    image: zapSimples,
+    alt: { en: 'Zap Simples inbox with sample conversations', pt: 'Caixa de entrada do Zap Simples com conversas de exemplo' },
+    code: 'https://github.com/icaroxavier/zap-simples',
   },
 ]
 
