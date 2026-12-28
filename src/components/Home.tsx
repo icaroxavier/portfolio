@@ -182,10 +182,10 @@ export function Home({ lang }: { lang: Lang }) {
               <ProjectLinks project={featured} lang={lang} />
             </div>
           </article>
-          <div className="mt-14 grid gap-x-8 gap-y-12 md:grid-cols-2">
+          <div className="mt-14 grid gap-x-8 gap-y-12 md:grid-cols-3">
             {others.map((p) => (
               <article key={p.name}>
-                <Image src={p.image} alt={p.alt[lang]} sizes="(min-width: 48rem) 36rem, 92vw" className="shot crop" />
+                <Image src={p.image} alt={p.alt[lang]} sizes="(min-width: 48rem) 24rem, 92vw" className="shot crop" />
                 <h3 className="mt-4 text-xl font-semibold">{p.name}</h3>
                 <p className="mt-1.5">{p.about[lang]}</p>
                 <ProjectLinks project={p} lang={lang} />
