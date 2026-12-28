@@ -2,6 +2,7 @@ import type { StaticImageData } from 'next/image'
 import suaGrana from '@/img/sua-grana.webp'
 import daevanion from '@/img/daevanion.webp'
 import zapSimples from '@/img/zap-simples.webp'
+import annyFarias from '@/img/anny-farias.webp'
 
 export type Lang = 'en' | 'pt'
 type T = Record<Lang, string>
@@ -315,6 +316,16 @@ export const projects: Project[] = [
     image: zapSimples,
     alt: { en: 'Zap Simples inbox with sample conversations', pt: 'Caixa de entrada do Zap Simples com conversas de exemplo' },
     code: 'https://github.com/icaroxavier/zap-simples',
+  },
+  {
+    name: 'Anny Farias',
+    about: {
+      en: 'A portfolio site for a model in Fortaleza, with a photo book that opens full screen. Next.js and TypeScript.',
+      pt: 'Site de portfólio de uma modelo de Fortaleza, com um book de fotos que abre em tela cheia. Next.js e TypeScript.',
+    },
+    image: annyFarias,
+    alt: { en: 'Anny Farias home page with her portrait', pt: 'Página inicial de Anny Farias com o retrato dela' },
+    href: 'https://annyfarias-site.vercel.app',
   },
 ]
 
