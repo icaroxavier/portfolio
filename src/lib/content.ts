@@ -19,8 +19,8 @@ export const LINKS = {
 
 export const ui = {
   title: {
-    en: 'Ícaro Xavier, Senior Software Engineer (Java, .NET, React)',
-    pt: 'Ícaro Xavier, engenheiro de software sênior (Java, .NET, React)',
+    en: 'Ícaro Xavier, Senior Software Engineer (Java, Spring, SQL, React)',
+    pt: 'Ícaro Xavier, engenheiro de software sênior (Java, Spring, SQL, React)',
   },
   description: {
     en: 'Senior Software Engineer at BMO, building a real-time trading platform with Java, Spring, React and TypeScript. Experience, results and projects.',
@@ -121,7 +121,8 @@ export const jobs: Job[] = [
         'Reduced regression bugs by ~70% with automated tests in Jest and React Testing Library.',
         'Used GitHub Copilot with AI agents, MCP and RAG in daily development to automate tickets, pipelines and tests.',
         'Shipped customizable data tables and real-time style rules with OpenFin and AG Grid.',
-        'Maintained a component library shared by 3+ teams and led code reviews.',
+        'Led code reviews that caught bugs earlier, kept one coding standard across teams and helped new hires get up to speed.',
+        'Maintained a component library shared by 3+ teams.',
       ],
       pt: [
         'Criei e ampliei as APIs REST em Java (Spring) por trás das telas de trading ao vivo, da modelagem dos dados aos novos endpoints.',
@@ -129,7 +130,8 @@ export const jobs: Job[] = [
         'Reduzi os bugs de regressão em ~70% com testes automatizados em Jest e React Testing Library.',
         'Usei GitHub Copilot com agentes de IA, MCP e RAG no dia a dia para automatizar tickets, pipelines e testes.',
         'Entreguei tabelas personalizáveis e regras de estilo em tempo real com OpenFin e AG Grid.',
-        'Mantive uma biblioteca de componentes usada por 3 ou mais times e conduzi code reviews.',
+        'Conduzi code reviews que pegaram bugs mais cedo, mantiveram um só padrão de código entre os times e ajudaram quem estava chegando.',
+        'Mantive uma biblioteca de componentes usada por 3 ou mais times.',
       ],
     },
     stack:
@@ -147,15 +149,15 @@ export const jobs: Job[] = [
     },
     did: {
       en: [
-        'Built the .docx viewing and editing pipeline in C#/.NET, processing the document XML on the backend, with a custom rich-text editor in React.',
+        'Built the .docx viewing and editing pipeline in C#/.NET, processing the document XML on the backend, with a custom rich-text editor in React, so users could read and edit bond issuance documents directly in the platform.',
         'Built the foundations of two core products from scratch: NowAuth, a single login for all the company’s apps, and NowDocs, where users create and manage bond issuance documents.',
-        'Created key structures of the questionnaire engine that generates bond documents and contracts.',
+        'Created key structures of the dynamic questionnaire engine that generates bond documents and contracts. Each new set of answers creates a new version, and users can compare versions.',
         'Cut UI development effort by ~40% by proposing and building the company-wide design system, adopted by 5 applications.',
       ],
       pt: [
-        'Criei o pipeline de visualização e edição de .docx em C#/.NET, processando o XML do documento no backend, com um editor de texto próprio em React.',
+        'Criei o pipeline de visualização e edição de .docx em C#/.NET, processando o XML do documento no backend, com um editor de texto próprio em React, para ler e editar documentos de emissão de títulos direto na plataforma.',
         'Construí do zero a base de dois produtos centrais: o NowAuth, login único para todos os apps da empresa, e o NowDocs, onde se criam e gerenciam documentos de emissão de títulos.',
-        'Criei estruturas centrais do motor de questionários que gera documentos e contratos de títulos.',
+        'Criei estruturas centrais do motor de questionários dinâmicos que gera documentos e contratos de títulos. Cada novo conjunto de respostas cria uma versão, e dá para comparar as versões.',
         'Reduzi em ~40% o esforço para criar telas ao propor e construir o design system da empresa, adotado por 5 aplicações.',
       ],
     },
